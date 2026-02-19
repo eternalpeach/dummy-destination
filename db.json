@@ -1,0 +1,20 @@
+{
+  "destination": [
+    {
+      "id": 1,
+      "country": "Singapore",
+      "destination": [ 
+        "Merlion Statue",
+        "Changi Airport",
+        "Universal Studios" ]
+    },
+     {
+      "id": 1,
+      "country": "Myanmar",
+      "destination": [ 
+        "Pagoda Shwedagon",
+        "U Bein Mandalay,"
+    ]
+    }
+  ]
+}
